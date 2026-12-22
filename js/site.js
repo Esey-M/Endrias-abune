@@ -1,5 +1,5 @@
 /* ============================================================
-   Debre Tsige Abune Endryas — site scripts
+   Debre Tsige Abune Endrias — site scripts
    ============================================================ */
 
 (function () {
